@@ -1,12 +1,24 @@
 # Heaven
 
-[Heaven](https://heaven.dev) gives every agent a computer: a persistent Linux
-Computer with root access, in pools that share CPU, memory and storage. Agents
-run it through the CLI, the HTTP API, SSH and MCP.
+**Fast, reliable, and cheap sandboxes for coding agents.**
 
-[Getting started](https://heaven.dev/docs/getting-started),
-[docs](https://heaven.dev/docs), [pricing](https://heaven.dev/pricing),
-[how Heaven compares](https://heaven.dev/compare).
+Give each coding agent its own Linux VM. Run tests in parallel, reconnect
+to a job after closing your terminal and share a web preview. Keep your
+files for a fresh boot or pause a standard sandbox with memory intact.
+Pay by the second while it runs.
+
+[Quickstart](https://heaven.dev/docs/getting-started) · [Pricing](https://heaven.dev/docs/spending) · [Benchmarks](https://heaven.dev/benchmarks) · [Connect an agent](https://heaven.dev/docs/agents)
+
+Install the [CLI](https://heaven.dev/docs/cli) with npm or [Homebrew](https://github.com/heavendotdev/homebrew-tap).
+Check your workspace credit and project cap before starting a sandbox.
+
+```sh
+npm install -g @heavendotdev/cli
+hvn auth login
+hvn sandbox create small
+```
+
+Exiting the shell leaves the sandbox running. [Stop or pause it](https://heaven.dev/docs/saves) when you're done.
 
 ## SDKs
 
@@ -20,11 +32,10 @@ The [SDK guide](https://heaven.dev/docs/sdks) covers all five.
 | [Ruby](https://heaven.dev/docs/sdks#ruby) | `gem install heaven-sdk` | [sdk-ruby](https://github.com/heavendotdev/sdk-ruby) |
 | [Java](https://heaven.dev/docs/sdks#java) | `dev.heaven:heaven-sdk` | [sdk-java](https://github.com/heavendotdev/sdk-java) |
 
-## GitHub Actions
+## Tools for agents
 
-[deploy-action](https://github.com/heavendotdev/deploy-action) deploys the
-commit your tests passed to a Computer and fails the job unless it goes live
-([guide](https://heaven.dev/docs/github-actions)).
+Use [MCP](https://heaven.dev/docs/mcp) or the [HTTP API](https://heaven.dev/docs/http-api)
+to run commands and retrieve their results.
 
-Questions: support@heaven.dev. Updates: [X](https://x.com/heavendotdev),
+[Support](mailto:support@heaven.dev) · [X](https://x.com/heavendotdev),
 [LinkedIn](https://www.linkedin.com/company/heavendotdev).
