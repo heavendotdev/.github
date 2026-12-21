@@ -20,9 +20,17 @@ hvn sandbox create small
 
 Exiting the shell leaves the sandbox running. [Stop or pause it](https://heaven.dev/docs/saves) when you're done.
 
+## Sandbox examples
+
+- [Run coding agents in parallel](https://heaven.dev/use-cases/coding-agents) from the same commit or [compare two models](https://heaven.dev/use-cases/agent-evaluations) on the same bug.
+- [Run generated Python](https://heaven.dev/use-cases/code-execution) on a CSV with outbound access off and return JSON to your app.
+- [Resume a development environment](https://heaven.dev/use-cases/development-environments) with your edits intact and [share a private preview](https://heaven.dev/use-cases/app-previews) of your branch.
+- [Split a Jest suite across four VMs](https://heaven.dev/use-cases/parallel-tests) or [capture a flaky Playwright test](https://heaven.dev/use-cases/browser-testing) and inspect the trace locally.
+- [Estimate GitHub Actions costs](https://heaven.dev/use-cases/github-actions) for your job lengths and runner sizes.
+
 ## SDKs
 
-The [SDK guide](https://heaven.dev/docs/sdks) covers all five.
+[Run a command with automatic cleanup](https://heaven.dev/developers/sdks) in any of the five languages below.
 
 | Language | Install | Source |
 | --- | --- | --- |
@@ -32,10 +40,13 @@ The [SDK guide](https://heaven.dev/docs/sdks) covers all five.
 | [Ruby](https://heaven.dev/docs/sdks#ruby) | `gem install heaven-sdk` | [sdk-ruby](https://github.com/heavendotdev/sdk-ruby) |
 | [Java](https://heaven.dev/docs/sdks#java) | `dev.heaven:heaven-sdk` | [sdk-java](https://github.com/heavendotdev/sdk-java) |
 
-## Tools for agents
+## Connect a tool
 
-Use [MCP](https://heaven.dev/docs/mcp) or the [HTTP API](https://heaven.dev/docs/http-api)
-to run commands and retrieve their results.
+| Tool | Try it | Reference |
+| --- | --- | --- |
+| Terminal | [Reconnect to a running job](https://heaven.dev/developers/cli) | [CLI commands](https://heaven.dev/docs/cli) |
+| Agent | [Check project access with a read-only prompt](https://heaven.dev/developers/mcp) | [MCP tools](https://heaven.dev/docs/mcp) |
+| App | [List sandboxes with curl](https://heaven.dev/developers/api) | [HTTP API](https://heaven.dev/docs/http-api) |
 
 [Support](mailto:support@heaven.dev) · [X](https://x.com/heavendotdev),
 [LinkedIn](https://www.linkedin.com/company/heavendotdev).
