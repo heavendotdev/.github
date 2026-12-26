@@ -1,6 +1,6 @@
 # Heaven
 
-**Fast, reliable, and cheap sandboxes for coding agents.**
+**Fast, cheap, and reliable sandboxes for coding agents.**
 
 Give each coding agent its own Linux VM. Run tests in parallel, reconnect
 to a job after closing your terminal and share a web preview. Keep your
